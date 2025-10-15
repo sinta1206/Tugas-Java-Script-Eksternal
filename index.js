@@ -1,0 +1,10 @@
+document.getElementById("h1").style.fontSize = "40px";            
+document.getElementById("h1").style.textAlign = "center";                 
+document.getElementById("teks").style.backgroundColor = "lightblue";    
+document.getElementById("teks").style.fontFamily = "Arial";         
+document.getElementById("div1").style.color = "red";              
+document.getElementById("div1").style.fontWeight = "bold";   
+document.getElementById("div2").style.color = "green"; 
+document.getElementById("div2").style.fontStyle = "italic";          
+document.getElementById("button").style.boxShadow = "2px 2px 2px grey";
+document.getElementById("button").style.border = "2px solid black"; 
